@@ -1,29 +1,20 @@
-# Baseball GM — Version 4: Player Profiles & Awards
+# Baseball GM — Version 5
 
-This release builds on Version 3's hybrid simulation and Statistics Hub.
+A free, local-save baseball franchise-management prototype hosted on GitHub Pages. No paid APIs or external AI services are used.
 
-## New in Version 4
-- Click a player in the roster or Statistics Hub to open a full player dossier.
-- Persistent, procedurally generated video-game-style player portrait with a stable appearance across visits and saved games. No image API or subscription is used.
-- Player bio: age, height, weight, birthplace, position, bats/throws, team, overall and potential.
-- Position-specific ratings: hitters have contact, power, discipline, speed, fielding and arm; pitchers have velocity, control, movement and stamina.
-- Automatically generated scouting assessment based on ratings.
-- Season and career statistical summaries, accolades, contract details, development history and career timeline.
-- Weekly AL/NL hitter and pitcher honors, best single-game performance, hottest/coldest team, and a permanent weekly report archive. Awards are attached to player career profiles.
-- Weekly awards are based on recorded simulated-game performance; single-game honors use generated individual game-performance records.
-
-## Existing features retained
-- 30-team hybrid league, inning-by-inning Game Center, quick simulation and Statistics Hub.
-- Local franchise save data in browser storage.
-
-## Publish
-Upload these four files to the root of the existing GitHub repository, replacing the prior versions, and commit the changes:
-- `index.html`
-- `manifest.json`
-- `sw.js`
-- `README.md`
-
-Keep the same repository and GitHub Pages URL. After GitHub Pages finishes publishing, refresh the site. If the old version remains cached, close the Home Screen app and reopen it, or refresh the site in Safari.
+## Version 5
+- Choose an MLB club before Opening Day; the franchise locks to that club once the first game begins. A quit-and-start-new option replaces the current local franchise save.
+- MLB team color themes; mobile-first interaction settings and standalone-app behavior.
+- Player profiles with team-card portraits, birthplace-informed appearance palettes, real college names, six potential tiers, color-coded attributes, contract term/AAV/total value/signing and expiry years, grouped accolades, and career transaction history.
+- Trade market with multi-player proposals, valuation based on age, potential, performance, contract and team need, four difficulty settings, counteroffer feedback, no hard untouchable restriction, and CPU-to-CPU trades.
+- Regular-season completion, 12-team postseason, best-of series, World Series, re-signing window, free agency, generated prospect draft with scouting ranges, player development/aging/retirement, Hall of Fame eligibility, career records, historical regular-season standings and champions. Historical playoff brackets are not stored.
+- IndexedDB-backed franchise persistence with localStorage fallback/compatibility for longer saves; supports a 100-season career target.
 
 ## Prototype limitations
-This remains an early playable prototype, not a full MLB simulation. Individual statistics and game performances are generated from player ratings and simulated game results; the game does not yet model every plate appearance, official scoring rules, complete pitching workloads, real schedules, or a full contract/development system. Some profile biography and scouting details are generated deterministically for consistency. Franchise data is stored locally in the browser on the device.
+- This is still an evolving simulation. Game/player stat generation and CPU roster logic are lightweight approximations, not a full official MLB schedule, complete play-by-play engine, or fully modeled minor-league ecosystem.
+- Re-signing and free agency are simplified; promotion/demotion workflows and complete minor-league operations are not yet implemented.
+- Portraits are locally generated SVG baseball-card illustrations, not external image assets or 3D renders.
+- Saves are stored on this device/browser. Do not clear website data if you want to keep your franchise.
+
+## Deploy
+Upload `index.html`, `manifest.json`, `sw.js`, and `README.md` directly to the repository root and commit. Keep GitHub Pages pointed at `main` / root.
