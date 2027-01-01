@@ -1,18 +1,29 @@
-# Baseball GM — starter prototype
+# Baseball GM — Version 4: Player Profiles & Awards
 
-This is an early playable web-app prototype for the Baseball GM project.
+This release builds on Version 3's hybrid simulation and Statistics Hub.
 
-## Publish free with GitHub Pages
-1. Create/sign in to a GitHub account.
-2. Create a **public** repository, for example `baseball-gm`.
-3. Upload `index.html`, `manifest.json`, and `sw.js` to the repository root.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. Open the provided `https://...github.io/...` address in Safari on your iPhone.
-7. In Safari tap **Share → Add to Home Screen**. If offered, enable **Open as Web App**, then tap Add.
+## New in Version 4
+- Click a player in the roster or Statistics Hub to open a full player dossier.
+- Persistent, procedurally generated video-game-style player portrait with a stable appearance across visits and saved games. No image API or subscription is used.
+- Player bio: age, height, weight, birthplace, position, bats/throws, team, overall and potential.
+- Position-specific ratings: hitters have contact, power, discipline, speed, fielding and arm; pitchers have velocity, control, movement and stamina.
+- Automatically generated scouting assessment based on ratings.
+- Season and career statistical summaries, accolades, contract details, development history and career timeline.
+- Weekly AL/NL hitter and pitcher honors, best single-game performance, hottest/coldest team, and a permanent weekly report archive. Awards are attached to player career profiles.
+- Weekly awards are based on recorded simulated-game performance; single-game honors use generated individual game-performance records.
 
-## Prototype notes
-- The game currently includes a 30-team selection, generated fictional roster, basic team dashboard, simple game simulation, division standings, sample transactions, strategy selection, and local save data.
-- Progress is stored in the browser's local storage on the device. Clearing Safari website data can erase the save.
-- This is a first playable foundation, not yet a complete baseball simulator. Trade negotiations, full MLB schedules, player stats, scouting, draft, contracts, offseason and playoffs are planned for later iterations.
-- Team/player data and simulation values are prototype data. No live MLB data connection is included.
+## Existing features retained
+- 30-team hybrid league, inning-by-inning Game Center, quick simulation and Statistics Hub.
+- Local franchise save data in browser storage.
+
+## Publish
+Upload these four files to the root of the existing GitHub repository, replacing the prior versions, and commit the changes:
+- `index.html`
+- `manifest.json`
+- `sw.js`
+- `README.md`
+
+Keep the same repository and GitHub Pages URL. After GitHub Pages finishes publishing, refresh the site. If the old version remains cached, close the Home Screen app and reopen it, or refresh the site in Safari.
+
+## Prototype limitations
+This remains an early playable prototype, not a full MLB simulation. Individual statistics and game performances are generated from player ratings and simulated game results; the game does not yet model every plate appearance, official scoring rules, complete pitching workloads, real schedules, or a full contract/development system. Some profile biography and scouting details are generated deterministically for consistency. Franchise data is stored locally in the browser on the device.
