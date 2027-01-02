@@ -1,23 +1,56 @@
-# Baseball GM — Version 6
+# Baseball GM — Version 7
 
-A free, mobile-first baseball franchise simulator for iPhone Home Screen and browser use. It uses local browser storage and requires no paid APIs or external AI services.
+A free, mobile-first baseball franchise simulator for iPhone Home Screen and browser use. It requires no paid APIs or external AI services.
 
-## Version 6 highlights
-- New franchise landing screen with Continue Career, five independent save slots, and load/delete controls. Existing Version 5 local franchise data is migrated into the first save slot when available.
-- Detailed team-colored player headshots, player personality archetypes and compatibility notes, player development history, contracts and negotiation, accolades, career transactions, and WAR estimates.
-- Trade market with full player lists, individual trade-value gauges, multi-player offers, and locked career trade difficulty.
-- Manager pool with distinct tactical styles, hiring/firing, manager contract information, and a custom batting-lineup editor.
-- Persistent inbox notifications for game results, weekly awards, injuries, trades, contract decisions, draft selections, and postseason events.
-- Year-organized weekly award archive, separate team and league history, World Series champion/opponent/series-score records, and a separate postseason page with game-by-game, round, and full-postseason simulation controls.
-- Division-organized standings with the user's division first, team status, upcoming opponent and record, single-game and multi-game simulation summaries, and inning-by-inning game commentary.
-- Expanded draft board with player scouting details and a reduced frequency of elite-potential prospects.
-- Improved modal scrolling and app-contained scroll behavior.
+## Version 7 — Front Office Expansion
 
-## Simulation notes
-- WAR is an in-game estimate, not an official MLB calculation. The game engine, player statistics, trade valuation, injuries, and CPU decisions remain simplified simulation models.
-- Player portraits are locally generated vector headshots; no image service or paid API is used.
-- The postseason bracket simulates series game-by-game, but its matchups and league schedule remain generated approximations rather than an official MLB schedule.
-- Save data is stored locally in the browser on this device. Keep the same browser/Home Screen app and do not clear website data if you want to preserve your careers. The five slots are local to this device and do not sync between devices.
+### Interface and navigation
+- Adds a persistent Back control, quick-navigation selector, additional front-office sections, and improved iPhone safe-area spacing.
+- Refreshes the headshot system with a new locally rendered illustrated sports-portrait design. Synthetic player-origin profiles drive a varied skin-tone palette; hair, facial details, team uniform colors, and stadium-style backgrounds vary by player.
+- Adds a current-season team performance panel to the Overview page and expands the roster table with age, service time, season statistics, WAR, and contract value.
+
+### Player systems
+- Assigns archetypes to existing players and new prospects. Archetypes weight player attributes, with uncommon hybrid combinations.
+- Adds player development plans, morale, fatigue, service-time tracking, trade protection, and a 40-man roster view.
+- Adds a new player-origin profile to support more varied headshots. These are fictional generated attributes, not claims about real people.
+- Reworks WAR into a transparent in-game estimate using offensive production, playing time, positional value, fielding estimates, baserunning, and pitcher run prevention.
+
+### Front office
+- Adds a contract-negotiation modal with term, AAV, role expectations, player acceptance, and positive/negative player feedback. It can be opened from the player profile and contract list.
+- Adds free-agent and international acquisition markets that use the contract negotiation flow.
+- Adds two-sided trade valuation, a trade block, incoming AI GM proposals, and accept/reject responses. Some veteran players receive no-trade protection.
+- Adds team GM profiles and philosophies that influence selected trade and draft decisions.
+- Adds scouting investment and uncertainty ranges for amateur prospects.
+- Adds a payroll dashboard and organization depth / 40-man roster management.
+
+### League and awards
+- Adds a league newsroom, power rankings, WAR leaders, rivalry stories, milestone notifications, and a year-end recap.
+- Adds AL/NL Player of the Month, Hitter of the Month, and Pitcher of the Month awards.
+- Adds annual MVP, Cy Young, Hank Aaron, Silver Slugger by position, Gold Glove by position, Most Improved Player, Manager of the Year, and team-wide offense/defense/pitching awards.
+- Makes weekly award editions expandable so winners and their supporting statistics are visible. Awards are classified as minor (weekly) or major (monthly and annual).
+- Adds direct navigation from inbox notifications to relevant game sections.
+- Full-game summaries identify a Player of the Game for both clubs.
+
+### Amateur draft
+- Generates 4,000 fictional prospects per draft class.
+- Runs a 10-round, 30-team snake draft with 300 total selections. All CPU teams make selections, and drafted players join their organizations.
+- Adds GM-style prospect rankings, archetype information, scouting confidence, uncertain potential ranges, and clickable prospect profiles with hidden exact attributes.
+
+## Simulation notes and limitations
+
+- Version 7 preserves the Version 6 save structure through additive migration. Existing franchise data and the five local save slots are intended to remain intact.
+- This remains a lightweight local simulator. AI organizations have different GM philosophies and make CPU trades and draft selections, but they are not yet equivalent to a full commercial baseball simulation engine.
+- WAR is an in-game estimate based on the statistics currently recorded. It is not an official MLB calculation and will be most meaningful after a substantial sample of games.
+- Player and team statistics are generated by a simplified game model. Park factors, full plate-appearance outcomes, detailed defensive events, service-time rules, waivers, and Rule 5 procedures are not yet modeled with full MLB fidelity.
+- Monthly and annual awards use the available simulated statistics and ratings; some award evaluations are approximations.
+- All generated players and portraits are fictional and created locally. No image or AI service is called.
+- Save data remains local to this device/browser and does not sync between devices. Do not clear Safari website data or delete the Home Screen app if you want to preserve existing franchises.
 
 ## Deploy
-Upload `index.html`, `manifest.json`, `sw.js`, and `README.md` directly to the GitHub repository root and commit to `main`. Keep GitHub Pages set to the `main` branch and root directory.
+
+1. Extract this ZIP.
+2. Upload `index.html`, `manifest.json`, `sw.js`, and `README.md` directly to the repository root.
+3. Commit the four replacements to `main`.
+4. Keep GitHub Pages set to the `main` branch and root directory.
+
+Do not upload the ZIP file itself. The app uses local browser storage and requires no subscription or paid API.
