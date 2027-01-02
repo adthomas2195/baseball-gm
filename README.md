@@ -1,6 +1,6 @@
-# Baseball GM — Version 8
+# Baseball GM — Version 9
 
-## Version 8 hotfix
+## Version 9 hotfix
 - Fixes the incoming General Manager trade-response flow so accept/reject decisions always close the response window and persist the proposal decision before optional inbox/news updates.
 - Adds a dedicated close control and visible status region to the trade-response window.
 - Keeps the existing franchise save key and IndexedDB save-slot system unchanged.
