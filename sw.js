@@ -1,4 +1,4 @@
-const CACHE = 'baseball-gm-v7';
+const CACHE = 'baseball-gm-v8';
 const FILES = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', event => {

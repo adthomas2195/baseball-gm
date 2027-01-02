@@ -1,3 +1,11 @@
+# Baseball GM — Version 8
+
+## Version 8 hotfix
+- Fixes the incoming General Manager trade-response flow so accept/reject decisions always close the response window and persist the proposal decision before optional inbox/news updates.
+- Adds a dedicated close control and visible status region to the trade-response window.
+- Keeps the existing franchise save key and IndexedDB save-slot system unchanged.
+- Increments the service-worker cache version to ensure the hotfix is loaded.
+
 # Baseball GM — Version 7
 
 A free, mobile-first baseball franchise simulator for iPhone Home Screen and browser use. It requires no paid APIs or external AI services.
